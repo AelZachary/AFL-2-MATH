@@ -1,0 +1,22 @@
+Metadata-Version: 2.4
+Name: himpunan-mathdisk
+Version: 0.1.0
+Summary: Implementasi Himpunan Matematika Diskrit dengan Python
+Author-email: Abel El Zachary <aelzachary@gmail.com>
+License: MIT
+Keywords: himpunan,matematika diskrit,set,python
+Requires-Python: >=3.7
+Description-Content-Type: text/markdown
+License-File: LICENSE
+Dynamic: license-file
+
+# Himpunan Matdis
+Library ini mengimplementasikan operasi himpunan menggunakan list tanpa class set.
+
+## Instalasi
+pip install himpunan-matdis
+
+## Penggunaan
+from himpunan import Himpunan
+h1 = Himpunan(1,2,3)
+print(h1)

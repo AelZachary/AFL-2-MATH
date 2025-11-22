@@ -1,0 +1,9 @@
+LICENSE
+README.md
+pyproject.toml
+himpunan/__init__.py
+himpunan/himpunan.py
+himpunan_mathdisk.egg-info/PKG-INFO
+himpunan_mathdisk.egg-info/SOURCES.txt
+himpunan_mathdisk.egg-info/dependency_links.txt
+himpunan_mathdisk.egg-info/top_level.txt
